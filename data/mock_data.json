@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "start_date": "2022-02-24",
+    "end_date": "2026-06-21",
+    "country": "Ukraine",
+    "last_updated": "2026-06-21",
+    "total_days": 1573,
+    "note": "Mock data generated to match historical statistics patterns"
+  },
+  "regional_summary": {
+    "Kyiv": 2217,
+    "Kharkiv": 1890,
+    "Sumy": 1456,
+    "Zaporizhzhia": 1234,
+    "Donetsk": 1089,
+    "Luhansk": 945,
+    "Dnipropetrovsk": 876,
+    "Mykolaiv": 834,
+    "Odesa": 798,
+    "Chernihiv": 723,
+    "Zhytomyr": 687,
+    "Poltava": 654,
+    "Kirovohrad": 598,
+    "Cherkasy": 567,
+    "Vinnytsia": 543,
+    "Volyn": 512,
+    "Rivne": 489,
+    "Ivano-Frankivsk": 456,
+    "Lviv": 423,
+    "Ternopil": 398,
+    "Khmelnytsky": 378,
+    "Zakarpatska": 354,
+    "Chernivtsi": 334,
+    "Halychyna": 312,
+    "Bucha": 287,
+    "Irpin": 276,
+    "Hostomel": 254,
+    "Brovary": 243,
+    "Makariv": 231,
+    "Ivankiv": 219,
+    "Vyshhorod": 207,
+    "Bila_Tserkva": 198,
+    "Vasylkiv": 187,
+    "Borodianka": 176,
+    "Obukhiv": 165,
+    "Obuhkiv_district": 154,
+    "Hadiach": 143,
+    "Konotop": 132,
+    "Okhtyrka": 121,
+    "Trostianets": 110,
+    "Other_regions": 898
+  },
+  "day_of_week_distribution": {
+    "Monday": 850,
+    "Tuesday": 870,
+    "Wednesday": 920,
+    "Thursday": 1100,
+    "Friday": 950,
+    "Saturday": 880,
+    "Sunday": 840
+  },
+  "hourly_distribution": {
+    "00:00": 1200,
+    "01:00": 1100,
+    "02:00": 1050,
+    "03:00": 980,
+    "04:00": 920,
+    "05:00": 850,
+    "06:00": 1250,
+    "07:00": 1400,
+    "08:00": 1550,
+    "09:00": 1650,
+    "10:00": 1700,
+    "11:00": 1750,
+    "12:00": 1800,
+    "13:00": 1850,
+    "14:00": 1900,
+    "15:00": 1950,
+    "16:00": 1900,
+    "17:00": 1850,
+    "18:00": 1800,
+    "19:00": 1750,
+    "20:00": 1850,
+    "21:00": 2100,
+    "22:00": 1950,
+    "23:00": 1400
+  },
+  "time_intervals": {
+    "06:00-08:00": 1500,
+    "08:00-12:00": 2100,
+    "12:00-16:00": 1800,
+    "16:00-00:00": 2000
+  },
+  "statistics": {
+    "total_alarms": 6074,
+    "total_media_explosions": 1453,
+    "total_artillery_threats": 847,
+    "average_duration_hours": 1.589,
+    "longest_duration": "87:45:12",
+    "last_duration": "06:38:17",
+    "longest_alarms": [
+      {
+        "date": "2022-03-15",
+        "duration": "87:45:12",
+        "location": "Kharkiv"
+      },
+      {
+        "date": "2022-03-02",
+        "duration": "76:32:45",
+        "location": "Kyiv"
+      },
+      {
+        "date": "2022-02-24",
+        "duration": "72:15:30",
+        "location": "Kharkiv"
+      }
+    ]
+  },
+  "sample_daily_records": [
+    {
+      "date": "2022-02-24",
+      "alarms_count": 12,
+      "explosions_media_reports": 5,
+      "artillery_threats": 3,
+      "peak_hour": 21,
+      "total_duration_hours": 3.5,
+      "regions_affected": ["Kyiv", "Kharkiv", "Sumy"]
+    },
+    {
+      "date": "2022-02-25",
+      "alarms_count": 15,
+      "explosions_media_reports": 7,
+      "artillery_threats": 4,
+      "peak_hour": 20,
+      "total_duration_hours": 4.2,
+      "regions_affected": ["Kyiv", "Kharkiv", "Chernihiv", "Sumy"]
+    },
+    {
+      "date": "2022-02-26",
+      "alarms_count": 18,
+      "explosions_media_reports": 9,
+      "artillery_threats": 5,
+      "peak_hour": 22,
+      "total_duration_hours": 5.1,
+      "regions_affected": ["Kyiv", "Kharkiv", "Zaporizhzhia", "Sumy"]
+    }
+  ]
+}
